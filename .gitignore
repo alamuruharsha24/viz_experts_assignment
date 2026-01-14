@@ -1,0 +1,33 @@
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Database
+backend/db/*.db
+backend/db/*.sqlite
+*.db
+*.sqlite
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Documentation generator artifacts
+PROJECT_DOCUMENTATION.pdf
+viz_experts_assignments.zip
+AetherStream-Upload.zip
